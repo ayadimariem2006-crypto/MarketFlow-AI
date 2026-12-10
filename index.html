@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>MarketFlow AI — Mariem Ayadi</title>
+  <title>MarketFlow AI — Gestion Intelligente du Marketing Digital</title>
   <style>
     :root {
       --bg: #070b14;
@@ -36,13 +36,13 @@
       position: sticky;
       top: 0;
       z-index: 50;
-      background: rgba(7, 11, 20, 0.88);
+      background: rgba(7, 11, 20, 0.9);
       backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--border);
     }
 
     .nav-inner {
-      max-width: 1120px;
+      max-width: 1140px;
       margin: 0 auto;
       padding: 0.9rem 1.4rem;
       display: flex;
@@ -75,7 +75,7 @@
 
     .nav-links {
       display: flex;
-      gap: 1.1rem;
+      gap: 1rem;
       align-items: center;
     }
 
@@ -89,7 +89,7 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      padding: 0.6rem 1.15rem;
+      padding: 0.62rem 1.15rem;
       border-radius: 10px;
       font-weight: 600;
       font-size: 0.9rem;
@@ -127,7 +127,7 @@
     }
 
     .hero h1 {
-      max-width: 800px;
+      max-width: 820px;
       margin: 0 auto 1rem;
       font-size: clamp(1.9rem, 4.5vw, 3rem);
       line-height: 1.18;
@@ -140,7 +140,7 @@
     }
 
     .hero p {
-      max-width: 650px;
+      max-width: 680px;
       margin: 0 auto 1.75rem;
       color: var(--muted);
       font-size: 1.02rem;
@@ -154,45 +154,45 @@
     }
 
     .container {
-      max-width: 1120px;
+      max-width: 1140px;
       margin: 0 auto;
-      padding: 3rem 1.4rem;
+      padding: 2.8rem 1.4rem;
     }
 
     .section-head {
       text-align: center;
-      max-width: 680px;
-      margin: 0 auto 2.2rem;
+      max-width: 700px;
+      margin: 0 auto 2rem;
     }
 
     .section-tag {
       color: var(--primary);
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.08em;
-      margin-bottom: 0.35rem;
+      margin-bottom: 0.3rem;
     }
 
     .section-head h2 {
       font-size: clamp(1.45rem, 3vw, 2rem);
-      margin-bottom: 0.5rem;
+      margin-bottom: 0.45rem;
     }
 
     .section-head p {
       color: var(--muted);
-      font-size: 0.95rem;
+      font-size: 0.94rem;
     }
 
     .grid-2 {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
-      gap: 1.35rem;
+      gap: 1.3rem;
     }
 
     .grid-4 {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
       gap: 1.15rem;
     }
 
@@ -204,119 +204,24 @@
     }
 
     .card h3 {
-      font-size: 1.12rem;
-      margin-bottom: 0.55rem;
+      font-size: 1.08rem;
+      margin-bottom: 0.5rem;
+      color: var(--primary);
     }
 
     .card p {
       color: var(--muted);
-      font-size: 0.94rem;
+      font-size: 0.93rem;
     }
 
-    /* CV / Profil Section */
-    .profile-card {
-      background: linear-gradient(180deg, var(--surface), #0b1222);
-      border: 1px solid rgba(56, 189, 248, 0.28);
-      border-radius: 20px;
-      padding: 2rem;
-    }
-
-    .profile-top {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 1.5rem;
-      padding-bottom: 1.5rem;
-      border-bottom: 1px solid var(--border);
-      margin-bottom: 1.5rem;
-    }
-
-    .avatar {
-      width: 115px;
-      height: 115px;
-      border-radius: 50%;
-      object-fit: cover;
-      border: 3px solid var(--primary);
-      background: var(--surface-2);
-      flex-shrink: 0;
-    }
-
-    .profile-info h3 {
-      font-size: 1.55rem;
-      margin-bottom: 0.25rem;
-    }
-
-    .profile-role {
-      color: var(--primary);
-      font-weight: 600;
-      font-size: 0.98rem;
-      margin-bottom: 0.65rem;
-    }
-
-    .contact-badges {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.6rem;
-    }
-
-    .c-badge {
-      background: var(--surface-2);
-      border: 1px solid var(--border);
-      padding: 0.35rem 0.75rem;
-      border-radius: 999px;
-      font-size: 0.84rem;
-      color: #cbd5e1;
-      text-decoration: none;
-    }
-
-    .cv-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
-      gap: 1.25rem;
-    }
-
-    .cv-block {
-      background: var(--surface-2);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 1.25rem;
-    }
-
-    .cv-block h4 {
+    .step-num {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
       color: var(--accent);
-      font-size: 0.95rem;
-      margin-bottom: 0.65rem;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
+      margin-bottom: 0.35rem;
     }
 
-    .cv-block ul {
-      padding-left: 1.1rem;
-      color: #cbd5e1;
-      font-size: 0.9rem;
-    }
-
-    .cv-block li {
-      margin-bottom: 0.4rem;
-    }
-
-    .tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.45rem;
-      margin-top: 0.4rem;
-    }
-
-    .tag {
-      background: rgba(56, 189, 248, 0.12);
-      color: var(--primary);
-      border: 1px solid rgba(56, 189, 248, 0.25);
-      padding: 0.25rem 0.65rem;
-      border-radius: 8px;
-      font-size: 0.82rem;
-    }
-
-    /* Demo Box */
     .demo-wrapper {
       background: var(--surface);
       border: 1px solid var(--border);
@@ -326,7 +231,7 @@
 
     .demo-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
       gap: 1.5rem;
     }
 
@@ -351,13 +256,13 @@
       background: var(--surface-2);
       border: 1px solid var(--border);
       border-radius: 14px;
-      padding: 1.25rem;
+      padding: 1.3rem;
     }
 
     .output-box h4 {
       color: var(--accent);
       font-size: 0.92rem;
-      margin: 0.75rem 0 0.25rem;
+      margin: 0.85rem 0 0.25rem;
     }
 
     .output-box h4:first-child { margin-top: 0; }
@@ -373,12 +278,17 @@
       padding: 1.8rem 1.4rem;
       text-align: center;
       color: var(--muted);
-      font-size: 0.86rem;
+      font-size: 0.88rem;
+    }
+
+    footer a {
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 600;
     }
 
     @media (max-width: 640px) {
       .hide-mobile { display: none; }
-      .profile-card { padding: 1.35rem; }
     }
   </style>
 </head>
@@ -391,14 +301,14 @@
         <span>MarketFlow AI</span>
       </a>
       <div class="nav-links">
-        <a href="#vision" class="hide-mobile">Projet</a>
+        <a href="#vision" class="hide-mobile">Vision</a>
+        <a href="#fonctionnalites" class="hide-mobile">Fonctionnalités</a>
         <a href="#demo" class="hide-mobile">Démo IA</a>
-        <a href="#profil" class="btn btn-primary">À propos / CV</a>
+        <a href="https://ayadimariem2006-crypto.github.io/" class="btn btn-outline">Portfolio Mariem Ayadi</a>
       </div>
     </div>
   </nav>
 
-  <!-- Hero -->
   <header class="hero">
     <div class="pill">Gestion fluide et intelligente des activités marketing</div>
     <h1>Développez votre présence en ligne avec <span class="gradient-text">MarketFlow AI</span></h1>
@@ -408,17 +318,16 @@
       grâce à l’intelligence artificielle.
     </p>
     <div class="hero-actions">
-      <a href="#demo" class="btn btn-primary">Tester l'assistant IA</a>
-      <a href="#profil" class="btn btn-outline">Découvrir la fondatrice</a>
+      <a href="#demo" class="btn btn-primary">Tester le générateur IA</a>
+      <a href="https://ayadimariem2006-crypto.github.io/" class="btn btn-outline">Voir le CV de la créatrice →</a>
     </div>
   </header>
 
-  <!-- Projet -->
   <section id="vision" class="container">
     <div class="section-head">
-      <div class="section-tag">Présentation du projet</div>
-      <h2>Problème, Cible &amp; Solution</h2>
-      <p>Rendre le marketing digital plus accessible, organisé et efficace pour tous.</p>
+      <div class="section-tag">Fondamentaux du Projet</div>
+      <h2>Problème, Cible, Solution &amp; Objectif</h2>
+      <p>Rendre le marketing digital plus accessible, structuré et rentable pour les petites structures.</p>
     </div>
 
     <div class="grid-2">
@@ -459,20 +368,49 @@
     </div>
   </section>
 
-  <!-- Démo -->
+  <section id="fonctionnalites" class="container">
+    <div class="section-head">
+      <div class="section-tag">Parcours Utilisateur</div>
+      <h2>Comment MarketFlow AI accompagne l'entreprise</h2>
+    </div>
+
+    <div class="grid-4">
+      <div class="card">
+        <div class="step-num">ÉTAPE 01</div>
+        <h3>Cadrage Stratégique</h3>
+        <p>Identification de la cible, des canaux prioritaires et des objectifs de campagne.</p>
+      </div>
+      <div class="card">
+        <div class="step-num">ÉTAPE 02</div>
+        <h3>Création de Contenu</h3>
+        <p>Rédaction rapide de textes, accroches et idées de posts adaptés au réseau choisi.</p>
+      </div>
+      <div class="card">
+        <div class="step-num">ÉTAPE 03</div>
+        <h3>Organisation Régulière</h3>
+        <p>Structuration d'un rythme de publication cohérent sans perte de temps.</p>
+      </div>
+      <div class="card">
+        <div class="step-num">ÉTAPE 04</div>
+        <h3>Optimisation Continue</h3>
+        <p>Ajustement des messages et formats selon l'engagement et les retours clients.</p>
+      </div>
+    </div>
+  </section>
+
   <section id="demo" class="container">
     <div class="section-head">
-      <div class="section-tag">Démonstration</div>
+      <div class="section-tag">Démonstration Interactive</div>
       <h2>Générateur de Campagne IA</h2>
     </div>
 
     <div class="demo-wrapper">
       <div class="demo-grid">
         <div>
-          <label for="bizName">Nom de l'entreprise</label>
+          <label for="bizName">Nom de l'entreprise ou marque</label>
           <input type="text" id="bizName" value="Atelier Nomade" />
 
-          <label for="platform">Réseau social</label>
+          <label for="platform">Réseau social principal</label>
           <select id="platform">
             <option value="Instagram">Instagram</option>
             <option value="TikTok">TikTok</option>
@@ -480,109 +418,43 @@
             <option value="LinkedIn">LinkedIn</option>
           </select>
 
-          <label for="goal">Objectif</label>
+          <label for="goal">Objectif principal</label>
           <select id="goal">
             <option value="visibilite">Développer la visibilité</option>
             <option value="ventes">Augmenter les ventes</option>
             <option value="fidelite">Fidéliser l'audience</option>
           </select>
 
+          <label for="tone">Ton de communication</label>
+          <select id="tone">
+            <option value="moderne et accessible">Moderne et accessible</option>
+            <option value="professionnel et rassurant">Professionnel et rassurant</option>
+            <option value="dynamique et créatif">Dynamique et créatif</option>
+          </select>
+
           <button class="btn btn-primary" style="width: 100%;" onclick="generateCampaign()">
-            Générer ma campagne
+            Générer ma stratégie &amp; publication
           </button>
         </div>
 
         <div class="output-box">
-          <h4>Stratégie recommandée</h4>
+          <h4>1. Stratégie recommandée</h4>
           <p id="outStrategy">Publier 3 contenus par semaine sur Instagram mêlant présentation produit, coulisses et preuve sociale pour renforcer la crédibilité d'Atelier Nomade.</p>
 
-          <h4>Idée de publication</h4>
+          <h4>2. Proposition de publication</h4>
           <p id="outPost">✨ Découvrez l'univers d'Atelier Nomade ! Chaque détail est pensé pour vous offrir qualité et authenticité. Dites-nous votre préférence en commentaire 👇 #MarketFlowAI #MarketingDigital</p>
-        </div>
-      </div>
-    </div>
-  </section>
 
-  <!-- CV & Profil -->
-  <section id="profil" class="container">
-    <div class="section-head">
-      <div class="section-tag">Porteuse du projet</div>
-      <h2>Profil &amp; Parcours</h2>
-    </div>
-
-    <div class="profile-card">
-      <div class="profile-top">
-        <img src="profile.jpg" alt="Mariem Ayadi" class="avatar" onerror="this.style.display='none'" />
-        <div class="profile-info">
-          <h3>Mariem Ayadi</h3>
-          <div class="profile-role">Étudiante en 2ème année E-Business — ESSECT Tunis</div>
-          <p style="color: var(--muted); font-size: 0.94rem; max-width: 680px; margin-bottom: 0.85rem;">
-            Étudiante motivée et responsable à l'ESSECT, passionnée par le Business Analysis,
-            les Systèmes d'Information et la Gestion des Données. Objectif : connecter les besoins
-            métiers avec des solutions technologiques et intelligentes.
-          </p>
-          <div class="contact-badges">
-            <span class="c-badge">📍 Tunis, Tunisie</span>
-            <a href="tel:+21651254020" class="c-badge">📞 +216 51 254 020</a>
-            <a href="mailto:ayadi.mariem.2006@gmail.com" class="c-badge">✉️ ayadi.mariem.2006@gmail.com</a>
-          </div>
-        </div>
-      </div>
-
-      <div class="cv-grid">
-        <div class="cv-block">
-          <h4>Formation (Education)</h4>
-          <ul>
-            <li>
-              <strong>ESSECT – École Supérieure des Sciences Économiques et Commerciales de Tunis</strong><br />
-              Licence en Business Computing – E-Business (2ème année, Semestre 3 | 2026–2027)
-            </li>
-            <li>
-              <strong>Baccalauréat Tunisien – Économie et Gestion</strong><br />
-              2025 | Mention / Moyenne : 14.54 / 20
-            </li>
-          </ul>
-        </div>
-
-        <div class="cv-block">
-          <h4>Expérience &amp; Certifications</h4>
-          <ul>
-            <li>
-              <strong>Stage – UIB Bank</strong> (1 Juillet 2026 – 31 Juillet 2026)<br />
-              Stage d'un mois dans le secteur bancaire et découverte de l'environnement professionnel.
-            </li>
-            <li>
-              <strong>Certification : Developing Self-Confidence</strong><br />
-              Certificat de participation (28–29 Mars 2026)
-            </li>
-          </ul>
-        </div>
-
-        <div class="cv-block">
-          <h4>Compétences Techniques</h4>
-          <div class="tags">
-            <span class="tag">Business Computing</span>
-            <span class="tag">SQL &amp; Bases de données</span>
-            <span class="tag">Modélisation UML</span>
-            <span class="tag">Programmation</span>
-            <span class="tag">Systèmes d'Information</span>
-            <span class="tag">Analyse de données</span>
-          </div>
-        </div>
-
-        <div class="cv-block">
-          <h4>Soft Skills &amp; Langues</h4>
-          <ul>
-            <li><strong>Qualités :</strong> Organisation, gestion du temps, rigueur, travail d'équipe, écoute active.</li>
-            <li><strong>Langues :</strong> Arabe (Langue maternelle), Français (Notions de base), Anglais (Notions de base).</li>
-          </ul>
+          <h4>3. Rythme suggéré</h4>
+          <p id="outPlan">• Lundi : Découverte / valeur ajoutée
+• Mercredi : Produit ou service en situation
+• Vendredi : Coulisses, avis ou appel à l'action</p>
         </div>
       </div>
     </div>
   </section>
 
   <footer>
-    <strong>MarketFlow AI</strong> — Réalisé par <strong>Mariem Ayadi</strong> • ESSECT Tunis
+    <strong>MarketFlow AI</strong> — Conçu par <a href="https://ayadimariem2006-crypto.github.io/">Mariem Ayadi</a>
   </footer>
 
   <script>
@@ -590,16 +462,19 @@
       const name = document.getElementById('bizName').value.trim() || 'Votre Marque';
       const platform = document.getElementById('platform').value;
       const goal = document.getElementById('goal').value;
+      const tone = document.getElementById('tone').value;
 
       const strategies = {
-        visibilite: `Miser sur des formats courts et dynamiques sur ${platform} (3 à 4 fois/semaine) pour faire découvrir ${name} à une nouvelle audience.`,
-        ventes: `Lancer une mini-campagne sur ${platform} avec démonstration produit, offre limitée et appel à l'action clair pour ${name}.`,
-        fidelite: `Créer un rendez-vous hebdomadaire sur ${platform} autour des coulisses et avis clients de ${name}.`
+        visibilite: `Adopter un ton ${tone} sur ${platform} avec 3 à 4 publications/semaine pour faire connaître ${name} auprès d'une audience élargie.`,
+        ventes: `Lancer une campagne ciblée sur ${platform} avec un ton ${tone}, mettant en avant les bénéfices clés de ${name} et une incitation à l'action claire.`,
+        fidelite: `Installer une routine éditoriale sur ${platform} sur un ton ${tone} autour des coulisses, nouveautés et retours clients de ${name}.`
       };
 
       document.getElementById('outStrategy').textContent = strategies[goal];
       document.getElementById('outPost').textContent =
-        `✨ Découvrez les nouveautés de ${name} sur ${platform} ! Qualité, proximité et créativité au rendez-vous. Partagez votre avis en commentaire 👇 #MarketFlowAI #${name.replace(/\s+/g, '')}`;
+        `✨ ${name} sur ${platform} ! Une approche ${tone} au service de vos besoins du quotidien. Partagez votre avis en commentaire 👇 #MarketFlowAI #${name.replace(/\s+/g, '')}`;
+      document.getElementById('outPlan').textContent =
+        `• Jour 1 : Message clé & bénéfice principal (${name})\n• Jour 3 : Démonstration / cas concret sur ${platform}\n• Jour 5 : Interaction audience & relance`;
     }
   </script>
 </body>
